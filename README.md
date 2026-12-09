@@ -52,7 +52,6 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![LibreSprite](https://img.shields.io/badge/LibreSprite-7B52AB?style=flat-square)
 ![Krita](https://img.shields.io/badge/Krita-3BABFF?style=flat-square&logo=krita&logoColor=white)
-![Blender](htt)
 
 ---
 
